@@ -5,7 +5,10 @@ import Image from "next/image";
 import GradientSeam from "./GradientSeam";
 import { withBasePath } from "@/lib/basePath";
 
-type SystemLink = { label: "Repo" | "Demo" | "Write-up"; href: string };
+type SystemLink = {
+  label: "Repo" | "Demo" | "Write-up" | "Phone demo" | "Staff inbox";
+  href: string;
+};
 
 type System = {
   index: string;
@@ -99,6 +102,25 @@ const systems: System[] = [
       { label: "Demo", href: "https://flowops-dzsr.onrender.com/" },
     ],
   },
+  {
+    index: "05",
+    category: "AI Customer Support",
+    name: "LiveSupport for Restaurants",
+    wordmark: "LiveSupport",
+    summary:
+      "AI customer support for restaurants: WhatsApp and web chat in one inbox, an AI agent that answers from real order and menu data, and staff who handle the escalations. Auto, Assist and Manual modes let the restaurant decide how much the AI does on its own.",
+    stats: [
+      ["3", "AI modes: Auto, Assist, Manual"],
+      ["~60", "Live-test scenarios on the real model"],
+    ],
+    tags: ["Node.js", "Express", "React", "PostgreSQL", "pgvector", "Redis", "Socket.io", "Gemini", "RAG"],
+    gradient: "from-[#10252b] via-[#12303a] to-[#08080a]",
+    links: [
+      { label: "Phone demo", href: "https://livesupport-2khl.onrender.com/phone/" },
+      { label: "Staff inbox", href: "https://livesupport-2khl.onrender.com/inbox" },
+      { label: "Repo", href: "" }, // TODO: LiveSupport repo URL (or leave empty if private)
+    ],
+  },
 ];
 
 export default function Systems() {
@@ -116,8 +138,8 @@ export default function Systems() {
           </h2>
           <p className="text-fg-dim text-base md:text-lg leading-relaxed mt-6 max-w-2xl">
             Recent products built end to end: a WhatsApp AI study assistant, a Paystack-backed
-            association portal, a workflow-automation builder, and an app for health-plan
-            enrollees.
+            association portal, a workflow-automation builder, an AI support desk for restaurants,
+            and an app for health-plan enrollees.
           </p>
         </div>
 
@@ -129,7 +151,7 @@ export default function Systems() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.7, delay: i * 0.08, ease: "easeOut" }}
-              className="group relative flex flex-col border border-line bg-bg-alt overflow-hidden"
+              className="group relative flex flex-col border border-line bg-bg-alt overflow-hidden md:[&:last-child:nth-child(odd)]:col-span-2"
             >
               <div className={`relative h-52 w-full overflow-hidden bg-gradient-to-br ${s.gradient}`}>
                 {s.image && (
