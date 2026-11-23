@@ -32,6 +32,7 @@ const systems: System[] = [
     category: "AI / ML Engineering",
     name: "Ranvier AI",
     wordmark: "Ranvier AI",
+    image: "/images/projects/ranvier.jpg",
     summary:
       "WhatsApp-accessible medical study copilot: textbook summaries, detailed explanations and multiple-choice drills, served by backend LLM inference with structured RAG retrieval over medical textbooks and a Redis cache for sub-second responses.",
     stats: [
@@ -42,7 +43,7 @@ const systems: System[] = [
     gradient: "from-[#1c1330] via-[#0f0c1e] to-[#08080a]",
     links: [
       { label: "Repo", href: "" }, // TODO: Ranvier AI repo URL (or leave empty if private)
-      { label: "Demo", href: "" }, // TODO: Ranvier AI demo URL (e.g. a wa.me link or video)
+      { label: "Demo", href: "https://black1dollar.github.io/Ranviar-/" },
       { label: "Write-up", href: withBasePath("/case-studies/ranvier-ai/") },
     ],
   },
@@ -68,20 +69,21 @@ const systems: System[] = [
   },
   {
     index: "03",
-    category: "Health-Tech · In progress",
+    category: "Health-Tech · Buildathon",
     name: "CoverMe",
     wordmark: "CoverMe",
+    image: "/images/projects/coverme.jpg",
     summary:
-      "An app that helps Nigerian NHIA and HMO enrollees understand what their health plan actually covers, and file a complaint when care is denied. Being built with a team for the IntroTech Buildathon 2026.",
+      "A voice-first app for Nigerian NHIA and HMO enrollees when care goes wrong: hold to talk or type what happened, in English or Pidgin, and start a case with your HMO. Includes a rights guide and one-tap emergency help. Built with a team for the IntroTech Buildathon 2026.",
     stats: [
-      ["NHIA & HMO", "Plan coverage, explained"],
+      ["English + Pidgin", "Voice or typed reports"],
       ["2026", "IntroTech Buildathon"],
     ],
-    tags: ["Full-Stack", "Health-Tech", "Team Build"],
+    tags: ["Full-Stack", "Health-Tech", "Voice Input", "Team Build"],
     gradient: "from-[#2a1710] via-[#170f0c] to-[#08080a]",
     links: [
+      { label: "Demo", href: "https://coverme-yd8v.onrender.com/" },
       { label: "Repo", href: "" }, // TODO: CoverMe repo URL (or leave empty if private)
-      { label: "Demo", href: "" }, // TODO: CoverMe demo URL once live
     ],
   },
   {
@@ -89,6 +91,7 @@ const systems: System[] = [
     category: "Workflow Automation",
     name: "FlowOps",
     wordmark: "FlowOps",
+    image: "/images/projects/flowops.jpg",
     summary:
       "A visual workflow-automation builder: chain webhook, cron and manual triggers with branching, loops, waits, custom JavaScript and LLM steps (Anthropic, OpenAI-compatible or Gemini). Credentials are encrypted on the server, and every save is kept as a restorable version.",
     stats: [
@@ -121,6 +124,24 @@ const systems: System[] = [
       { label: "Repo", href: "" }, // TODO: LiveSupport repo URL (or leave empty if private)
     ],
   },
+  {
+    index: "06",
+    category: "Health-Tech · AI Assistant",
+    name: "AI Doctor",
+    wordmark: "AI Doctor",
+    summary:
+      "An AI health assistant: a clerking chat that asks one question at a time and hands over to human doctors, plus a cycle tracker and fitness & vitals tracking. It gives general guidance only and never prescribes; a red-flag check runs before the AI and routes emergencies straight to doctors.",
+    stats: [
+      ["Red-flag check", "Runs before the AI replies"],
+      ["Gemini / Claude", "Switchable AI provider"],
+    ],
+    tags: ["React", "TypeScript", "Vite", "Tailwind", "Supabase", "Postgres RLS", "Realtime", "Edge Functions"],
+    gradient: "from-[#10281f] via-[#143626] to-[#08080a]",
+    links: [
+      { label: "Demo", href: "https://aidoc-dyk9.onrender.com/" },
+      { label: "Repo", href: "" }, // TODO: AI Doctor repo URL (or leave empty if private)
+    ],
+  },
 ];
 
 export default function Systems() {
@@ -139,7 +160,7 @@ export default function Systems() {
           <p className="text-fg-dim text-base md:text-lg leading-relaxed mt-6 max-w-2xl">
             Recent products built end to end: a WhatsApp AI study assistant, a Paystack-backed
             association portal, a workflow-automation builder, an AI support desk for restaurants,
-            and an app for health-plan enrollees.
+            an AI health assistant, and an app for health-plan enrollees.
           </p>
         </div>
 
