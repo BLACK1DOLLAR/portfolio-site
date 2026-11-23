@@ -110,6 +110,7 @@ const systems: System[] = [
     category: "AI Customer Support",
     name: "LiveSupport for Restaurants",
     wordmark: "LiveSupport",
+    image: "/images/projects/livesupport.jpg",
     summary:
       "AI customer support for restaurants: WhatsApp and web chat in one inbox, an AI agent that answers from real order and menu data, and staff who handle the escalations. Auto, Assist and Manual modes let the restaurant decide how much the AI does on its own.",
     stats: [
@@ -129,6 +130,7 @@ const systems: System[] = [
     category: "Health-Tech · AI Assistant",
     name: "AI Doctor",
     wordmark: "AI Doctor",
+    image: "/images/projects/ai-doctor.jpg",
     summary:
       "An AI health assistant: a clerking chat that asks one question at a time and hands over to human doctors, plus a cycle tracker and fitness & vitals tracking. It gives general guidance only and never prescribes; a red-flag check runs before the AI and routes emergencies straight to doctors.",
     stats: [
