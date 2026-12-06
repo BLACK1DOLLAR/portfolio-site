@@ -9,7 +9,7 @@ export const JOB_TITLE = "Full Stack Developer";
 export const EMAIL = "blackdollarcodes@protonmail.com";
 export const GITHUB_URL = "https://github.com/BLACK1DOLLAR";
 export const LINKEDIN_URL =
-  "https://www.linkedin.com/in/augustine-ikechukwu-sylvanus-86215844a";
+  "https://www.linkedin.com/in/sylvanus-ikechukwu-augustine";
 export const UPWORK_URL = "https://www.upwork.com/freelancers/~0116a1faa2dd28dde5";
 export const WHATSAPP_DIGITS = "2348147590814";
 
